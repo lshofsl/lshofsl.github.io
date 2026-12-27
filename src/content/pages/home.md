@@ -1,18 +1,18 @@
 ---
-pageTitle: "Alex Mercer — Principal Cloud & Platform Architect"
-description: "Alex Mercer — Principal Cloud & Platform Architect. Multi-region AWS infrastructure, Terraform automation, Astro static architecture, and photography."
+pageTitle: "Ana Sofia -- Home"
+description: "Home page from my website"
 # Powers the 2-column classic hero (`hero.style: 'classic'` in `src/theme.config.ts`)
 # and serves as fallback copy when `hero.style: 'metrics'` omits optional fields.
 intro:
-  eyebrow: "The Navigator Starter Theme"
-  heading: "Alex Mercer"
-  leftColumn: "I’m a Principal Cloud & Platform Architect focused on resilient, low-latency distributed systems—designing multi-region edge architectures, declarative Terraform pipelines, and zero-SSR static web platforms."
-  rightColumn: "This site runs on The Navigator—an open-source Astro 7.4 + Tailwind CSS v4 starter theme with optional AWS S3 Multi-Region Access Point (MRAP) + CloudFront SigV4a infrastructure and automated GitHub Actions / GitLab CI pipelines. Follow the 3-part setup flow below to make it yours without touching a single .astro template."
+  eyebrow: "Home Webpage"
+  heading: "Ana Sofia Salcido Gutierrez"
+  leftColumn: "I’m a graduated master student from the University of Padova of the program Physics of Data, focusing on Complex Systems and Artificial Life areas"
+  rightColumn: "This website is a space where I can share project, ideas and more about me to connect with people with the same interested, I am always open to start discussion on topics that I am appasionated "
   ctaLabel: "Explore background & living CV"
   ctaHref: "/about/"
 setupGuide:
   # Set `enabled: false` (or remove this block) once you finish customizing your site to hide the 3-step setup banner on `/`
-  enabled: true
+  enabled: false
   eyebrow: "Start Here · 3-Part Setup & Deployment Flow"
   heading: "Customize & Deploy This Theme in 3 Steps"
   subtitle: "Everything is data-driven. Start with Part 1 to configure your identity and content, then choose between zero-config static hosting (Part 3) or the optional multi-region AWS Terraform stack (Part 2)."
