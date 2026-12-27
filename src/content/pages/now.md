@@ -1,35 +1,35 @@
 ---
-pageTitle: "Alex Mercer — Now"
-description: "What Alex Mercer is focused on right now: multi-region edge infrastructure, open-source Astro tooling, homelab experiments, and photography."
+pageTitle: "Ana Sofia — Now"
+description: "What I'm up to right now"
 badge: "Current snapshot"
-lastUpdated: "November 2026"
+lastUpdated: "December 2026"
 heading: "What I’m doing now"
-introHtml: 'This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" class="underline decoration-amber-500/60 hover:decoration-amber-500 text-gray-900 dark:text-white font-medium">/now</a> page—a periodic snapshot of current engineering priorities, homelab experiments, and offline pursuits.'
+introHtml: 'A periodic snapshot of my current priorities, technical experiments, and offline pursuits.'
 nowSections:
   - icon: "location"
     title: "Where I am"
     paragraphs:
-      - "Based in San Francisco, California (PST / UTC-8), collaborating with distributed platform teams across North America, Europe, and APAC."
+      - "Based in Hermosillo, Sonora, Mexico (MST / UTC-7), open to work and spending my time learning how to build a webpage and diving deeper into morphogenesis."
   - icon: "engineering"
-    title: "Engineering Focus"
+    title: "Topics I'm Interested In"
     paragraphs:
-      - '<strong class="font-semibold text-gray-900 dark:text-white">Multi-Region Edge Delivery:</strong> Refining declarative Terraform blueprints for globally replicated S3 Multi-Region Access Points (MRAP) behind CloudFront native SigV4A Origin Access Control (OAC).'
-      - '<strong class="font-semibold text-gray-900 dark:text-white">Zero-Runtime Static Tooling:</strong> Building build-time Remark and Rehype compilers for inline SVG diagrams, zero-JS AST tooltips, and content-addressed Open Graph card pipelines.'
+      - '<strong class="font-semibold text-gray-900 dark:text-white">Artificial Life:</strong> Since my thesis focuses on Neural Cellular Automata (NCA), I really fell in love with the field and everything around it. In the near future, I want to specialize more deeply and get hands-on experience in a lab.'
+      - '<strong class="font-semibold text-gray-900 dark:text-white">Distributed systems:</strong> One of my favorite courses in my master’s was <em>Modern Computing for Physics</em>, where we learned about GPUs and programming in CUDA. It opened my mind to how crucial hardware is in both research experiments and everyday computing.'
   - icon: "homelab"
     title: "In the Homelab"
     paragraphs:
-      - "Running a quiet, low-power Proxmox VE cluster backed by NVMe ZFS mirrors passed through via PCIe HBA, segmented across isolated VLANs with automated off-site encrypted snapshots."
+      - "Working on Linux systems and learning more about cloud interfaces."
   - icon: "offline"
     title: "Hands-On & Offline"
     subsections:
-      - title: "Architectural Photography"
+      - title: "Photography"
         paragraphs:
-          - "Exploring long-exposure twilight studies of suspension bridges, brutalist concrete geometry, and Pacific coastal fog."
-      - title: "Trail Running & Alpine Touring"
+          - "Exploring cities around the world."
+      - title: "Relax time"
         paragraphs:
-          - "Logging weekend elevation along the Marin Headlands and preparing gear for winter backcountry touring in the Sierra Nevada."
+          - "Listening to music, painting, and hanging out with my friends :)."
   - icon: "reading"
     title: "Reading & Studying"
     paragraphs:
-      - "Revisiting foundational papers on consensus protocols, active-active replication latencies, and modern compiler bundlers."
+      - "Keeping up with papers and books on dynamical systems, morphogenesis, and bio-inspired AI."
 ---
