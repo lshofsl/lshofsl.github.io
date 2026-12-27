@@ -7,7 +7,7 @@ intro:
   eyebrow: "Home Webpage"
   heading: "Ana Sofia Salcido Gutierrez"
   leftColumn: "I’m a graduated master student from the University of Padova of the program Physics of Data, focusing on Complex Systems and Artificial Life areas"
-  rightColumn: "This website is a space where I can share project, ideas and more about me to connect with people with the same interested, I am always open to start discussion on topics that I am appasionated "
+  rightColumn: "This website is a space where I can share projects, ideas, and more about myself to connect with people who share my interests; I'm always open to talking about topics I'm passionate about."
   ctaLabel: "Explore background & living CV"
   ctaHref: "/about/"
 setupGuide:
