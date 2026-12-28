@@ -89,7 +89,6 @@ export const siteConfig: SiteIdentityConfig = {
     defaultKeywords: [
       'Ana Sofia Salcido Gtz',
       'example.com',
-      'Platform Architect',
       'Physics | Physics of Data',
     ],
   },
@@ -99,9 +98,9 @@ export const siteConfig: SiteIdentityConfig = {
     alternateName: 'Ana Sofia Salcido Gutierrez',
     avatar: 'author.jpg',
     aboutImage: 'author.jpg',
-    tagline: 'Cloud & Platform Architecture',
+    tagline: 'Physicist',
     jobTitle: 'Physics of Data',
-    bio: 'Master degree in physics of data with thesis work on Neural Cellular Automata.',
+    bio: 'Master degree in physics of data with focus on Neural Cellular Automata.',
     location: 'Hermosillo, Sonora, Mexico',
     email: 'anasofia.11223@gmail.com',
     knowsAbout: [
