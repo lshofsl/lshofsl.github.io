@@ -29,7 +29,7 @@ export type HomePageKey =
   | 'about'
   | 'now'
   | 'photography'
-  | 'log'
+  //| 'log'
   | 'tags'
   | 'contact';
 
@@ -243,8 +243,8 @@ export const themeMechanics: ThemeMechanicsConfig = {
     ariaLabel: siteConfig.site.title,
     letterSpacing: '0.22em',
     fontSize: 14,
-    showCompass: true,
-    compassAngle: 42,
+    showCompass: false,
+   // compassAngle: 42,
   },
 
   integrations: {
@@ -266,7 +266,7 @@ export const themeMechanics: ThemeMechanicsConfig = {
       { label: 'Blog', href: '/blog/', enabled: true, activePrefixes: ['/tags'] },
       { label: 'Projects', href: '/projects/', enabled: true },
       { label: 'Photography', href: '/photography/', enabled: true },
-      { label: 'Log', href: '/log/', enabled: true },
+      { label: 'Log', href: '/log/', enabled: false },
       { label: 'Contact', href: '/contact/', enabled: true },
     ],
   },
@@ -280,7 +280,7 @@ export const themeMechanics: ThemeMechanicsConfig = {
     projects: true,
     glossary: true,
     photography: true,
-    log: true,
+    log: false,
     tags: true,
     contact: true,
     contactForm: true,
@@ -290,16 +290,16 @@ export const themeMechanics: ThemeMechanicsConfig = {
 
   hero: {
     style: 'classic',
-    eyebrow: 'Ana Sofia - Physicist',
-    heading: 'Alex Mercer — Systems built to hold up under real production pressure.',
-    leadHighlight: 'The Navigator',
-    lead: 'is an open-source Astro 7 static architecture and engineering showcase by Alex Mercer, a Principal Cloud & Platform Architect. Built around declarative Terraform automation, optional 17-region AWS S3 MRAP + CloudFront SigV4a delivery, and zero-bloat web performance.',
-    metrics: [
-      { value: '12+', label: 'Years Cloud & Platform Architecture', accent: 'amber' },
-      { value: '17', label: 'AWS Storage Mesh Regions (Optional)', accent: 'default' },
-      { value: '0 KB', label: 'Client Framework Overhead', accent: 'default' },
-      { value: '100%', label: 'Terraform-Declared & Automated', accent: 'emerald' },
-    ],
+    eyebrow: 'Ana Sofia — Physicist',
+    heading: 'Ana Sofia — Modeling complex systems through computational physics',
+    leadHighlight: 'Welcome',
+    lead: 'I’m a physicist exploring Artificial Life, Neural Cellular Automata, and scientific computing. Here I share my thesis work, projects, notes, and photography.',
+    //metrics: [
+    //  { value: '12+', label: 'Years Cloud & Platform Architecture', accent: 'amber' },
+    //  { value: '17', label: 'AWS Storage Mesh Regions (Optional)', accent: 'default' },
+    //  { value: '0 KB', label: 'Client Framework Overhead', accent: 'default' },
+    //  { value: '100%', label: 'Terraform-Declared & Automated', accent: 'emerald' },
+    //],
     actions: [
       { label: 'Read Background', href: '/about/', variant: 'primary' },
       { label: 'Setup & Tech Articles', href: '/blog/', variant: 'secondary' },
@@ -320,7 +320,7 @@ export const themeMechanics: ThemeMechanicsConfig = {
   },
 
   openGraph: {
-    brandLabel: 'ALEX MERCER',
+    brandLabel: 'Ana Sofia',
     locationPinLabel: siteConfig.author.location,
   },
 
@@ -339,7 +339,7 @@ export const themeMechanics: ThemeMechanicsConfig = {
       { label: 'Colophon', href: '/blog/2026-11-03-part-2-provisioning-aws-mrap-cloudfront-terraform-gitlab-ci/', icon: 'info', highlight: true },
     ],
     // It's a free theme — feel free to set this to `false` to hide the footer credit!
-    showThemeAttribution: true,
+    showThemeAttribution: false,
   },
 };
 
