@@ -136,6 +136,29 @@
   scrollbar-width: none;
 }
 
+
+
+
+/* ==========================================================================
+   General color scheme, name amber is by default but here we can choose which color we want 
+   ========================================================================== */
+
+@theme {
+  --color-amber-50:  #f4ffe0;
+  --color-amber-100: #e5ffb3;
+  --color-amber-200: #ccff99;
+  --color-amber-300: #ccff66;
+  --color-amber-400: #ccff33;
+  --color-amber-500: #ccff00;
+  --color-amber-600: #669933;
+  --color-amber-700: #669900;
+  --color-amber-800: #4d7300;
+  --color-amber-900: #334d00;
+  --color-amber-950: #1a2600;
+}
+
+
+
 /* ==========================================================================
    Dark-Blue + Chartreuse/Olive Accent Overrides
    ========================================================================== */
