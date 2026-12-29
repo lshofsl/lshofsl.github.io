@@ -1,21 +1,17 @@
 ---
-title: "Why Zero-SSR Static Architecture Still Wins at the Global Edge"
-description: "Evaluating latency, operational failure modes, and cost economics of pre-rendered static edge architectures fronted by CloudFront and multi-region S3 object storage."
-pubDate: 2026-10-28
+title: "Pattern Formation: A mathematical model"
+description: "We do a small review on the theory behind pattern formation, a topic explored from evolutionary biology to complex systems."
+pubDate: 2026-12-29
 sectionNav: true
-tags: ["Architecture", "AWS", "Infrastructure", "AstroJS"]
+tags: ["RD systems", "Turing","Python", "Patterns"]
 ---
 
-Modern web frameworks make it tempting to default to Server-Side Rendering (SSR) or edge compute workers for content-driven sites. Yet for engineering blogs, documentation portals, portfolios, and marketing sites, compiling everything ahead of time via Static Site Generation (SSG) remains unmatched in reliability, security, and Time to First Byte (TTFB).
+In nature we observed different pattern, from the shells to animal prints. The formation of these patterns become interesting as there are nobody indicating how to form, therefore the pattern is the result of local interaction. For example, the flock of birds is the result of the communication between the birds and not that the front bird is giving directions, this phenomena is called "emergence" sometimes. 
+Unforeseen, the same mathematician that created a method to decrypt the messages from the Nazi's in the WWII and become the father of modern computing, Alan Turing, spend some time studying the pattern formation and how can we analyze it from a mathematical point of view. In his paper "The chemical basis of morphogenesis" (1952) Turing make some consideration and in idealized system he considered the interaction of different chemical substances called morphogen and the process of pattern formation or morphogensis from the interaction of these morphogens in a reaction-difussion system through a tissue. 
+Sadly, by the homophobia and segregation of that time, Turing couldn't work more as his reputation was bad and this article was not taken seriously. However, as we will see, it may not be that astonished that Turing has these ideas on pattern formation from its work on algorithms
 
-## Eliminating Runtime Moving Parts
+## One Chemical Specie = One Dimension Diffusion System. 
 
-When every route is pre-rendered into deterministic HTML at build time:
 
-1. **Zero Origin Compute Cold Starts**: There are no container clusters, serverless functions, or database connection pools in the request path.
-2. **Multi-Region Active-Active Durability**: Static artifacts stored across regional Amazon S3 buckets behind a Multi-Region Access Point (MRAP) survive entire regional cloud outages automatically.
-3. **Predictable Security Posture**: With no runtime application server parsing dynamic query parameters or session cookies, whole classes of injection and SSRF vulnerabilities disappear.
 
-## Progressive Enhancement Where It Counts
-
-Static delivery does not mean sacrificing interactivity. By combining Astro 7 build-time rendering with targeted, zero-dependency TypeScript modules—such as keyboard-accessible lightboxes, viewport-clamped DOM tooltips, and scroll-spy section navigation capsules—you get instant page loads alongside a responsive, tactile user experience.
+## Two or More Species: Pattern Formation 
